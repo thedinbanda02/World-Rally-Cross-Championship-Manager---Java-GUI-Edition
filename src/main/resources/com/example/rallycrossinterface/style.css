@@ -1,0 +1,48 @@
+.root {
+   -fx-background-image: url("background1.jpg");
+   -fx-background-size: cover;
+   -fx-background-position: center;
+   -fx-background-repeat: no-repeat;
+
+}
+
+.button{
+    -fx-background-color: #C0A080;
+    -fx-effect: dropshadow( one-pass-box , black , 8 , 0.0 , 2 , 0 );
+    -fx-text-fill: #F8F8FF;
+    -fx-font: bold 20pt "Arial";
+    -fx-background-radius: 30;
+}
+.button:hover{
+    -fx-background-color: #9A8066;
+    -fx-background-radius: 30;
+}
+
+.label{
+    -fx-font-family: "sans-serif";
+}
+
+.text-field{
+    -fx-background-color: #F8F8FF;
+}
+
+.table-view{
+    -fx-background-color: #F8F8FF;
+    -fx-border-color: linear-gradient(to left bottom,#61D8DE, #E839f6);
+}
+
+.table-view .column-header{
+    -fx-background-color: #C0A080;
+}
+
+.table-row-cell{
+    -fx-background-color: transparent;
+}
+
+.calendar-grid {
+    -fx-background-color: #C0A080;
+}
+
+.combo-box .list-cell{
+    -fx-background-color: #C0A080;
+}

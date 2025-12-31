@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="mainpage" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" styleClass="root" stylesheets="@style.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rallycrossinterface.HelloController">
+   <children>
+      <Button layoutX="111.0" layoutY="145.0" mnemonicParsing="false" onAction="#switchtoADDview" text="Add Record">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Button>
+      <Button layoutX="355.0" layoutY="145.0" mnemonicParsing="false" onAction="#switchtoDDDview" text="Delete Record">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="600.0" layoutY="145.0" mnemonicParsing="false" onAction="#switchtoUDDview" text="Update Record">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Button>
+      <Button layoutX="308.0" layoutY="413.0" mnemonicParsing="false" onAction="#switchtoSTFLFTview" text="Save And Retrive Records">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Button>
+      <Button layoutX="260.0" layoutY="248.0" mnemonicParsing="false" onAction="#switchtoVCTview" text="View Rallycross Standing Table ">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Button>
+      <Button fx:id="exitbutton" layoutX="386.0" layoutY="511.0" mnemonicParsing="false" onAction="#exit" prefHeight="52.0" prefWidth="126.0" text="Exit">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Button>
+      <Label alignment="CENTER" layoutY="22.0" prefHeight="52.0" prefWidth="900.0" text="Rallycross.2023" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="48.0" />
+         </font>
+      </Label>
+      <Button layoutX="85.0" layoutY="332.0" mnemonicParsing="false" onAction="#switchtoSRRview" text="Simulating A Random Race">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Button>
+      <Button layoutX="512.0" layoutY="332.0" mnemonicParsing="false" onAction="#switchtoVRLview" prefHeight="52.0" prefWidth="299.0" text="View Race Schedule">
+         <font>
+            <Font size="25.0" />
+         </font></Button>
+      <Line endX="471.99993896484375" endY="-5.5999908447265625" layoutX="427.0" layoutY="98.0" startX="-428.0" startY="-5.5999908447265625" strokeWidth="5.0" />
+   </children>
+</AnchorPane>
